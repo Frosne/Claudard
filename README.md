@@ -66,7 +66,7 @@ Limit to a specific section:
 python3 -m spec_coverage generate spec.md --output path/to/tests/ --section "Handling Failures"
 ```
 
-Each generated stub contains a `// [matched-req-id]` annotation linking the test to its requirement. Replace `matched-` with nothing once you've verified the test is correct.
+Each generated stub contains a `// [matched-req-id]` annotation linking the test to its requirement. Once you've verified the test is correct, change it to `// [req-id]` to mark it as confirmed.
 
 ### Match existing tests to requirements
 
